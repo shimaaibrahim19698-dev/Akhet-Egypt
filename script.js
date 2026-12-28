@@ -20,12 +20,22 @@ kinds.forEach((button) => {
     currentKind = button.dataset.kind;
     kinds.forEach((other) => other.setAttribute('aria-pressed', String(other === button)));
     byId('trips-title').textContent = currentKind;
+    document.querySelectorAll('.trip-list').forEach((list) => {
+      list.hidden = list.dataset.kind !== currentKind;
+    });
   });
 });
+let suggestedWish = '';
 document.querySelectorAll('.trip a').forEach((link) => {
   link.addEventListener('click', () => {
     showForm(true);
     byId('kind').value = currentKind;
+    // Mention the trip, but never overwrite what the visitor typed
+    const wishes = byId('wishes');
+    if (wishes.value === suggestedWish) {
+      suggestedWish = `I'd like to know more about "${link.dataset.trip}".`;
+      wishes.value = suggestedWish;
+    }
   });
 });
 
@@ -53,5 +63,6 @@ byId('send').addEventListener('click', () => {
 });
 byId('again').addEventListener('click', () => {
   form.reset();
+  suggestedWish = '';
   showForm(true);
 });
