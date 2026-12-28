@@ -79,7 +79,7 @@ button { cursor: pointer; }
 /* Hero */
 .hero { position: relative; display: flex; align-items: center; min-height: clamp(640px, 58vw, 860px); overflow: hidden; }
 /* Wider than the screen, so the lotus sits to the right of the headline */
-.hero-image { position: absolute; inset: 0; width: 124%; max-width: none; height: 100%; object-fit: cover; object-position: 60% 20%; }
+.hero-image { position: absolute; inset: 0; width: 130%; max-width: none; height: 100%; object-fit: cover; object-position: 60% 20%; }
 .hero::after {
   content: "";
   position: absolute;
