@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Akhet Egypt | Egypt beyond the surface</title>
+  <meta name="description" content="Discover journeys through Egypt designed with depth, care, and meaning.">
+  <!-- Keeps search engines away while the page has placeholders. Remove at launch. -->
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0f0f10">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&amp;family=Montserrat:wght@400;500;600&amp;family=Playfair+Display:ital@1&amp;display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="#top"><img src="images/logo.svg" alt=""> Akhet Egypt</a>
+      <nav class="links" aria-label="Main">
+      <a href="#journeys">Journeys</a>
+      <a href="#story">Our story</a>
+      <a href="#stones">Behind every stone</a>
+      <a href="#care">Our care</a>
+      </nav>
+      <div class="header-actions">
+        <a class="button gold" href="#plan">Plan your journey</a>
+        <button class="button line menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu">
+          <svg width="22" height="16" viewBox="0 0 22 16" aria-hidden="true"><path d="M0 1.5H22M0 8H22M0 14.5H22" stroke="#c6a75e" stroke-width="2"/></svg>
+        </button>
+      </div>
+    </div>
+    <nav class="menu" id="menu" aria-label="Menu" hidden>
+      <a href="#journeys">Journeys</a>
+      <a href="#story">Our story</a>
+      <a href="#stones">Behind every stone</a>
+      <a href="#care">Our care</a>
+      <a class="button gold" href="#plan">Plan your journey</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img class="hero-image" src="images/hero.jpg" width="2304" height="1044" alt="Egypt at night from space, with the Nile and its delta glowing gold">
+      <div class="wrap">
+        <h1>Egypt beyond the surface</h1>
+        <p>Discover journeys designed with depth, care, and meaning.</p>
+        <div class="hero-actions">
+          <a class="button gold" href="#journeys">Explore journeys</a>
+          <a class="button line" href="#plan">Plan your experience</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section light story" id="story">
+      <div class="wrap split">
+        <h2>A warm and safe space to explore Egypt with depth, care, and meaning</h2>
+        <div class="story-text">
+          <p>Akhet Egypt was born from a deep passion for the timeless wonders of ancient Egypt: its beauty, its meaning, and the stories hidden within it.</p>
+          <p>Like the Akhet, the horizon where every journey begins, we open the gateway to a deeper, more meaningful Egypt.</p>
+          <p class="quote">Egypt is not just to be seen, but to be understood.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section journeys" id="journeys">
+      <div class="wrap stack">
+        <div class="section-head">
+          <h2>Choose your way in</h2>
+          <p>From refined luxury to accessible experiences, every journey gets the same quality, depth, and attention to detail.</p>
+        </div>
+        <div class="kinds">
+        <button class="kind" type="button" data-kind="Cultural journeys" aria-pressed="true">
+          <img src="images/cultural.svg" alt="">
+          <span class="kind-caption"><span class="kind-name">Cultural journeys</span><span class="kind-line">Temples, tombs, and the people who built them</span></span>
+        </button>
+        <button class="kind" type="button" data-kind="Luxury escapes" aria-pressed="false">
+          <img src="images/luxury.svg" alt="">
+          <span class="kind-caption"><span class="kind-name">Luxury escapes</span><span class="kind-line">Refined stays and unhurried days</span></span>
+        </button>
+        <button class="kind" type="button" data-kind="Hidden Egypt" aria-pressed="false">
+          <img src="images/hidden.svg" alt="">
+          <span class="kind-caption"><span class="kind-name">Hidden Egypt</span><span class="kind-line">Deserts, oases, and quieter places</span></span>
+        </button>
+        <button class="kind" type="button" data-kind="Nile experiences" aria-pressed="false">
+          <img src="images/nile.svg" alt="">
+          <span class="kind-caption"><span class="kind-name">Nile experiences</span><span class="kind-line">Life at the river’s own pace</span></span>
+        </button>
+        </div>
+        <div class="trips">
+          <div class="section-head">
+            <h3 id="trips-title" aria-live="polite">Cultural journeys</h3>
+            <p class="note">Trip details are coming soon</p>
+          </div>
+          <div class="trip-list">
+          <article class="trip">
+            <h4>[First trip name]</h4>
+            <p>[One sentence on what makes this trip special]</p>
+            <dl>
+              <div><dt>Length</dt><dd>[Days]</dd></div>
+              <div><dt>Route</dt><dd>[Places]</dd></div>
+              <div><dt>From</dt><dd>[Price]</dd></div>
+            </dl>
+            <a href="#plan">Ask about this trip</a>
+          </article>
+          <article class="trip">
+            <h4>[Second trip name]</h4>
+            <p>[One sentence on what makes this trip special]</p>
+            <dl>
+              <div><dt>Length</dt><dd>[Days]</dd></div>
+              <div><dt>Route</dt><dd>[Places]</dd></div>
+              <div><dt>From</dt><dd>[Price]</dd></div>
+            </dl>
+            <a href="#plan">Ask about this trip</a>
+          </article>
+          <article class="trip">
+            <h4>[Third trip name]</h4>
+            <p>[One sentence on what makes this trip special]</p>
+            <dl>
+              <div><dt>Length</dt><dd>[Days]</dd></div>
+              <div><dt>Route</dt><dd>[Places]</dd></div>
+              <div><dt>From</dt><dd>[Price]</dd></div>
+            </dl>
+            <a href="#plan">Ask about this trip</a>
+          </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section stone stories" id="stones">
+      <div class="wrap stack">
+        <h2>Behind every stone, a story waiting to be discovered</h2>
+        <div class="story-list">
+        <article>
+          <svg width="120" height="72" viewBox="0 0 120 72" aria-hidden="true"><circle cx="60" cy="28" r="20" fill="#C6A75E"/><path d="M4 68C8 34 20 22 32 22C44 22 44 54 60 54C76 54 76 22 88 22C100 22 112 34 116 68Z" fill="none" stroke="#C6A75E" stroke-width="2.5"/></svg>
+          <h3>The horizon in our name</h3>
+          <p>Ancient Egyptians wrote akhet, the horizon, as the sun resting between two hills. It marked the place where the sun was born each morning.</p>
+        </article>
+        <article>
+          <svg width="120" height="72" viewBox="0 0 120 72" aria-hidden="true"><g fill="none" stroke="#C6A75E" stroke-width="2.5" stroke-linejoin="round"><path d="M60 6C74 22 74 44 60 58C46 44 46 22 60 6Z" fill="#C6A75E"/><path d="M52 50C36 44 30 28 34 14C42 16 48 22 50 28M68 50C84 44 90 28 86 14C78 16 72 22 70 28"/><path d="M56 56C36 58 20 46 14 30C22 28 30 30 34 34M64 56C84 58 100 46 106 30C98 28 90 30 86 34"/><path d="M8 68H112"/></g></svg>
+          <h3>The flower that follows the sun</h3>
+          <p>The blue lotus closes at night and opens again by day. Egyptians saw creation and rebirth in it, and carved it into columns across the country.</p>
+        </article>
+        <article>
+          <svg width="120" height="72" viewBox="0 0 120 72" aria-hidden="true"><path d="M6 68V16L18 6H102L114 16V68" fill="none" stroke="#C6A75E" stroke-width="2.5"/><path d="M50 68V34H70V68Z" fill="#C6A75E"/><path d="M20 68V34H38V68M82 68V34H100V68M14 22H106" fill="none" stroke="#C6A75E" stroke-width="2.5"/></svg>
+          <h3>Two mornings at Abu Simbel</h3>
+          <p>Around 22 February and 22 October, the rising sun reaches deep inside the Great Temple and lights the statues in its innermost room.</p>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section light sand" id="care">
+      <div class="wrap stack">
+        <h2>In good hands, from the first message</h2>
+        <div class="care-list">
+        <div>
+          <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><path d="M8 36C8 24 22 28 22 18C22 10 32 10 34 14"/><circle cx="8" cy="38" r="3"/><path d="M34 6C39 6 41 10 41 13C41 18 34 24 34 24C34 24 27 18 27 13C27 10 29 6 34 6Z"/></svg>
+          <h3>Personalized planning</h3>
+          <p>Your pace, your interests, and your budget shape the route.</p>
+        </div>
+        <div>
+          <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><path d="M22 4L38 10V21C38 31 31 37 22 41C13 37 6 31 6 21V10Z"/><path d="M14 22L20 28L31 16"/></svg>
+          <h3>Safe and guided</h3>
+          <p>A warm, thoughtfully guided experience you can enjoy with confidence.</p>
+        </div>
+        <div>
+          <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="17"/><path d="M29 15L25 25L15 29L19 19Z"/></svg>
+          <h3>Local expertise</h3>
+          <p>People who love this country show you the Egypt they know.</p>
+        </div>
+        <div>
+          <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><path d="M12 7H32L41 18L22 39L3 18ZM3 18H41M15 18L22 39L29 18L22 7Z"/></svg>
+          <h3>Quality guaranteed</h3>
+          <p>The same care on every journey, whatever its price.</p>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section light" id="travelers">
+      <div class="wrap stack">
+        <div class="section-head">
+          <h2>What travelers carry home</h2>
+          <p class="note">Traveler stories are coming soon</p>
+        </div>
+        <div class="traveler-list">
+        <figure>
+          <blockquote class="quote">[A traveler’s own words about a moment they remember]</blockquote>
+          <figcaption><span class="portrait">Photo</span> [Name, country]</figcaption>
+        </figure>
+        <figure>
+          <blockquote class="quote">[A traveler’s own words about feeling safe and cared for]</blockquote>
+          <figcaption><span class="portrait">Photo</span> [Name, country]</figcaption>
+        </figure>
+        <figure>
+          <blockquote class="quote">[A traveler’s own words about their guide]</blockquote>
+          <figcaption><span class="portrait">Photo</span> [Name, country]</figcaption>
+        </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section stone plan" id="plan">
+      <div class="wrap split">
+        <div class="plan-intro">
+          <img src="images/logo.svg" alt="">
+          <h2>Begin your journey</h2>
+          <p>Tell us what draws you to Egypt. We’ll reply with ideas shaped around you, with no payment and no obligation.</p>
+        </div>
+        <div class="form-card">
+          <form class="fields" id="inquiry" novalidate>
+            <p class="note wide">Preview: this form isn’t connected yet, so requests don’t reach us.</p>
+            <div class="field"><label for="name">Your name</label><input id="name" type="text" autocomplete="name"></div>
+            <div class="field"><label for="email">Email</label><input id="email" type="email" autocomplete="email"></div>
+            <div class="field">
+              <label for="kind">Kind of journey</label>
+              <select id="kind">
+                <option>Not sure yet</option>
+                <option>Cultural journeys</option>
+                <option>Luxury escapes</option>
+                <option>Hidden Egypt</option>
+                <option>Nile experiences</option>
+              </select>
+            </div>
+            <div class="field"><label for="when">When, roughly?</label><input id="when" type="text"></div>
+            <div class="field wide"><label for="wishes">What would you love to see or feel?</label><textarea id="wishes" rows="4"></textarea></div>
+            <p class="error wide" id="form-error" role="alert" hidden></p>
+            <button class="button gold wide" id="send" type="button">Send my request</button>
+          </form>
+          <div class="sent" id="sent" role="status" hidden>
+            <h3 id="sent-title">Thank you</h3>
+            <p>This is a preview, so your request was not sent or saved.</p>
+            <button class="button gold" id="again" type="button">Back to the form</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div>
+        <p class="brand">Akhet Egypt</p>
+        <p class="quote">Egypt beyond the surface</p>
+      </div>
+      <nav aria-label="Footer">
+      <a href="#journeys">Journeys</a>
+      <a href="#story">Our story</a>
+      <a href="#stones">Behind every stone</a>
+      <a href="#plan">Plan your journey</a>
+      </nav>
+      <div class="contact"><span>[Email address]</span><span>[Phone or WhatsApp]</span><span>[Social media links]</span></div>
+    </div>
+  </footer>
+</body>
+</html>
