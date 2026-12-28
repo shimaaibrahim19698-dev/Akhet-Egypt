@@ -54,349 +54,280 @@
       </div>
     </section>
 
-    <section class="section light story" id="story">
-      <div class="wrap split">
+    <section class="dawn" id="story">
+      <div class="dawn-sky" id="dawn">
         <h2>A warm and safe space to explore Egypt with depth, care, and meaning</h2>
-        <div class="story-text">
+        <div class="sun"></div>
+        <img class="hills" src="images/hills.svg" alt="The sun rising between two hills, the ancient sign for the horizon">
+      </div>
+      <div class="light section">
+        <div class="wrap story-text">
+          <p class="quote">Egypt is not just to be seen, but to be understood.</p>
           <p>Akhet Egypt was born from a deep passion for the timeless wonders of ancient Egypt: its beauty, its meaning, and the stories hidden within it.</p>
           <p>Like the Akhet, the horizon where every journey begins, we open the gateway to a deeper, more meaningful Egypt.</p>
-          <p class="quote">Egypt is not just to be seen, but to be understood.</p>
         </div>
       </div>
     </section>
 
     <section class="section journeys" id="journeys">
-      <div class="wrap stack">
+      <div class="wrap">
         <div class="section-head">
           <h2>Choose your way in</h2>
-          <p>From refined luxury to accessible experiences, every journey gets the same quality, depth, and attention to detail.</p>
+          <p>Pick a kind of journey, then open a trip to see its route light up on the map.</p>
         </div>
         <div class="kinds">
-        <button class="kind" type="button" data-kind="Cultural journeys" aria-pressed="true">
-          <img src="images/cultural.svg" alt="">
-          <span class="kind-caption"><span class="kind-name">Cultural journeys</span><span class="kind-line">Temples, tombs, and the people who built them</span></span>
-        </button>
-        <button class="kind" type="button" data-kind="Luxury escapes" aria-pressed="false">
-          <img src="images/luxury.svg" alt="">
-          <span class="kind-caption"><span class="kind-name">Luxury escapes</span><span class="kind-line">Refined stays and unhurried days</span></span>
-        </button>
-        <button class="kind" type="button" data-kind="Hidden Egypt" aria-pressed="false">
-          <img src="images/hidden.svg" alt="">
-          <span class="kind-caption"><span class="kind-name">Hidden Egypt</span><span class="kind-line">Deserts, oases, and quieter places</span></span>
-        </button>
-        <button class="kind" type="button" data-kind="Nile experiences" aria-pressed="false">
-          <img src="images/nile.svg" alt="">
-          <span class="kind-caption"><span class="kind-name">Nile experiences</span><span class="kind-line">Life at the river’s own pace</span></span>
-        </button>
+          <button class="kind" type="button" data-kind="Cultural journeys" aria-pressed="true">
+            <img src="images/cultural.svg" alt="">
+            <span class="kind-name">Cultural journeys</span>
+          </button>
+          <button class="kind" type="button" data-kind="Luxury escapes" aria-pressed="false">
+            <img src="images/luxury.svg" alt="">
+            <span class="kind-name">Luxury escapes</span>
+          </button>
+          <button class="kind" type="button" data-kind="Hidden Egypt" aria-pressed="false">
+            <img src="images/hidden.svg" alt="">
+            <span class="kind-name">Hidden Egypt</span>
+          </button>
+          <button class="kind" type="button" data-kind="Nile experiences" aria-pressed="false">
+            <img src="images/nile.svg" alt="">
+            <span class="kind-name">Nile experiences</span>
+          </button>
         </div>
-        <div class="trips">
-          <div class="section-head">
+        <div class="explorer">
+          <div class="map">
+            <img src="images/map.svg" alt="">
+            <svg id="map" viewBox="0 0 1000 800" role="img" aria-label="Map of Egypt with the trip’s stops">
+              <path id="sail" d="M573 497C572 502 564 519 567 529C570 538 585 542 590 554C594 565 594 584 594 596C594 608 592 620 592 625"/>
+              <g id="legs"></g>
+              <g class="stop" data-stop="alexandria" transform="translate(378 56)"><circle r="8"/><text x="-14" y="-14" text-anchor="end">Alexandria</text></g>
+              <g class="stop" data-stop="siwa" transform="translate(66 216)"><circle r="8"/><text x="18" y="8" text-anchor="start">Siwa</text></g>
+              <g class="stop" data-stop="cairo" transform="translate(473 149)"><circle r="8"/><text x="-18" y="8" text-anchor="end">Cairo</text></g>
+              <g class="stop" data-stop="bahariya" transform="translate(304 284)"><circle r="8"/><text x="18" y="8" text-anchor="start">Bahariya</text></g>
+              <g class="stop" data-stop="catherine" transform="translate(667 267)"><circle r="8"/><text x="18" y="8" text-anchor="start">Saint Catherine</text></g>
+              <g class="stop" data-stop="sharm" transform="translate(694 319)"><circle r="8"/><text x="18" y="8" text-anchor="start">Sharm El Sheikh</text></g>
+              <g class="stop" data-stop="hurghada" transform="translate(657 371)"><circle r="8"/><text x="18" y="8" text-anchor="start">Hurghada</text></g>
+              <g class="stop" data-stop="luxor" transform="translate(573 497)"><circle r="8"/><text x="18" y="8" text-anchor="start">Luxor</text></g>
+              <g class="stop" data-stop="edfu" transform="translate(590 554)"><circle r="8"/><text x="18" y="8" text-anchor="start">Edfu</text></g>
+              <g class="stop" data-stop="komombo" transform="translate(594 596)"><circle r="8"/><text x="18" y="0" text-anchor="start">Kom Ombo</text></g>
+              <g class="stop" data-stop="aswan" transform="translate(592 625)"><circle r="8"/><text x="18" y="20" text-anchor="start">Aswan</text></g>
+              <g class="stop" data-stop="abusimbel" transform="translate(503 765)"><circle r="8"/><text x="-18" y="8" text-anchor="end">Abu Simbel</text></g>
+            </svg>
+          </div>
+          <div class="trips">
             <h3 id="trips-title" aria-live="polite">Cultural journeys</h3>
             <p class="note">Sample routes. Final details and prices are being confirmed.</p>
-          </div>
-          <div class="trip-list" data-kind="Cultural journeys">
-            <article class="trip">
-              <h4>The temples, end to end</h4>
-              <p class="route">Cairo, Luxor, Aswan, Abu Simbel</p>
-              <p>For travelers who want the whole story, from the first pyramids to the temples Ramses II carved into a cliff.</p>
-              <dl>
-              <div><dt>Length</dt><dd>10 days</dd></div>
-              <div><dt>From</dt><dd>[Price]</dd></div>
-              </dl>
-              <details>
-                <summary>Day by day</summary>
+            <div class="trip-list" data-kind="Cultural journeys">
+              <details class="trip" data-stops="cairo luxor aswan abusimbel" open>
+                <summary><span class="trip-name">The temples, end to end</span><span class="trip-facts">10 days</span></summary>
+                <p>For travelers who want the whole story, from the first pyramids to the temples Ramses II carved into a cliff.</p>
                 <ol>
-                <li>Arrive in Cairo</li>
-                <li>Pyramids of Giza and the Grand Egyptian Museum</li>
-                <li>Saqqara, Memphis, and Dahshur</li>
-                <li>Fly to Luxor for Karnak and Luxor Temple</li>
-                <li>Valley of the Kings and the temple of Hatshepsut</li>
-                <li>Abydos and Dendera</li>
-                <li>Edfu and Kom Ombo on the way to Aswan</li>
-                <li>Abu Simbel</li>
-                <li>Philae, then fly to Cairo</li>
-                <li>Departure</li>
+                  <li>Arrive in Cairo</li>
+                  <li>Pyramids of Giza and the Grand Egyptian Museum</li>
+                  <li>Saqqara, Memphis, and Dahshur</li>
+                  <li>Fly to Luxor for Karnak and Luxor Temple</li>
+                  <li>Valley of the Kings and the temple of Hatshepsut</li>
+                  <li>Abydos and Dendera</li>
+                  <li>Edfu and Kom Ombo on the way to Aswan</li>
+                  <li>Abu Simbel</li>
+                  <li>Philae, then fly to Cairo</li>
+                  <li>Departure</li>
                 </ol>
+                <p class="trip-foot"><span>From [Price]</span><a href="#plan" data-trip="The temples, end to end">Ask about this trip</a></p>
               </details>
-              <a href="#plan" data-trip="The temples, end to end">Ask about this trip</a>
-            </article>
-            <article class="trip">
-              <h4>From Alexandria to Luxor</h4>
-              <p class="route">Cairo, Aswan, Luxor, Alexandria</p>
-              <p>Pharaohs on the Nile, then Greeks and Romans by the Mediterranean, in one trip.</p>
-              <dl>
-              <div><dt>Length</dt><dd>9 days</dd></div>
-              <div><dt>On the Nile</dt><dd>3 nights</dd></div>
-              <div><dt>From</dt><dd>[Price]</dd></div>
-              </dl>
-              <details>
-                <summary>Day by day</summary>
+              <details class="trip" data-stops="cairo aswan komombo edfu luxor alexandria" data-sails>
+                <summary><span class="trip-name">From Alexandria to Luxor</span><span class="trip-facts">9 days, 3 nights on the Nile</span></summary>
+                <p>Pharaohs on the Nile, then Greeks and Romans by the Mediterranean, in one trip.</p>
                 <ol>
-                <li>Arrive in Cairo</li>
-                <li>Pyramids of Giza and the Grand Egyptian Museum</li>
-                <li>Fly to Aswan, visit Philae, and board the ship</li>
-                <li>Kom Ombo and Edfu</li>
-                <li>Valley of the Kings and the temple of Hatshepsut</li>
-                <li>Karnak and Luxor Temple, then fly to Cairo</li>
-                <li>Alexandria: catacombs, Qaitbay Citadel, and the library</li>
-                <li>A free day in Cairo</li>
-                <li>Departure</li>
+                  <li>Arrive in Cairo</li>
+                  <li>Pyramids of Giza and the Grand Egyptian Museum</li>
+                  <li>Fly to Aswan, visit Philae, and board the ship</li>
+                  <li>Kom Ombo and Edfu</li>
+                  <li>Valley of the Kings and the temple of Hatshepsut</li>
+                  <li>Karnak and Luxor Temple, then fly to Cairo</li>
+                  <li>Alexandria: catacombs, Qaitbay Citadel, and the library</li>
+                  <li>A free day in Cairo</li>
+                  <li>Departure</li>
                 </ol>
+                <p class="trip-foot"><span>From [Price]</span><a href="#plan" data-trip="From Alexandria to Luxor">Ask about this trip</a></p>
               </details>
-              <a href="#plan" data-trip="From Alexandria to Luxor">Ask about this trip</a>
-            </article>
-            <article class="trip">
-              <h4>Pyramids, tombs, and the sea</h4>
-              <p class="route">Cairo, Luxor, Hurghada</p>
-              <p>The great sites first, then slow days by the Red Sea to let it all settle.</p>
-              <dl>
-              <div><dt>Length</dt><dd>8 days</dd></div>
-              <div><dt>From</dt><dd>[Price]</dd></div>
-              </dl>
-              <details>
-                <summary>Day by day</summary>
+              <details class="trip" data-stops="cairo luxor hurghada">
+                <summary><span class="trip-name">Pyramids, tombs, and the sea</span><span class="trip-facts">8 days</span></summary>
+                <p>The great sites first, then slow days by the Red Sea to let it all settle.</p>
                 <ol>
-                <li>Arrive in Cairo</li>
-                <li>Pyramids of Giza and the Grand Egyptian Museum</li>
-                <li>Fly to Luxor for the Valley of the Kings</li>
-                <li>On to Hurghada</li>
-                <li>A free day by the sea</li>
-                <li>A free day by the sea</li>
-                <li>Fly back to Cairo</li>
-                <li>Departure</li>
+                  <li>Arrive in Cairo</li>
+                  <li>Pyramids of Giza and the Grand Egyptian Museum</li>
+                  <li>Fly to Luxor for the Valley of the Kings</li>
+                  <li>On to Hurghada</li>
+                  <li>A free day by the sea</li>
+                  <li>A free day by the sea</li>
+                  <li>Fly back to Cairo</li>
+                  <li>Departure</li>
                 </ol>
+                <p class="trip-foot"><span>From [Price]</span><a href="#plan" data-trip="Pyramids, tombs, and the sea">Ask about this trip</a></p>
               </details>
-              <a href="#plan" data-trip="Pyramids, tombs, and the sea">Ask about this trip</a>
-            </article>
-          </div>
-          <div class="trip-list" data-kind="Luxury escapes" hidden>
-            <article class="trip">
-              <h4>Cairo and Luxor in five days</h4>
-              <p class="route">Cairo, Luxor</p>
-              <p>A short, refined escape with five-star stays and flights between the two cities.</p>
-              <dl>
-              <div><dt>Length</dt><dd>5 days</dd></div>
-              <div><dt>From</dt><dd>[Price]</dd></div>
-              </dl>
-              <details>
-                <summary>Day by day</summary>
+            </div>
+            <div class="trip-list" data-kind="Luxury escapes" hidden>
+              <details class="trip" data-stops="cairo luxor" open>
+                <summary><span class="trip-name">Cairo and Luxor in five days</span><span class="trip-facts">5 days</span></summary>
+                <p>A short, refined escape with five-star stays and flights between the two cities.</p>
                 <ol>
-                <li>Arrive in Cairo</li>
-                <li>Pyramids of Giza and the Grand Egyptian Museum</li>
-                <li>Fly to Luxor for Karnak and Luxor Temple</li>
-                <li>Valley of the Kings, then an evening flight to Cairo</li>
-                <li>Departure</li>
+                  <li>Arrive in Cairo</li>
+                  <li>Pyramids of Giza and the Grand Egyptian Museum</li>
+                  <li>Fly to Luxor for Karnak and Luxor Temple</li>
+                  <li>Valley of the Kings, then an evening flight to Cairo</li>
+                  <li>Departure</li>
                 </ol>
+                <p class="trip-foot"><span>From [Price]</span><a href="#plan" data-trip="Cairo and Luxor in five days">Ask about this trip</a></p>
               </details>
-              <a href="#plan" data-trip="Cairo and Luxor in five days">Ask about this trip</a>
-            </article>
-            <article class="trip">
-              <h4>The Nile, unhurried</h4>
-              <p class="route">Cairo, Luxor, Edfu, Aswan</p>
-              <p>Five-star hotels, a five-star ship, and four nights to watch the riverbanks drift past.</p>
-              <dl>
-              <div><dt>Length</dt><dd>8 days</dd></div>
-              <div><dt>On the Nile</dt><dd>4 nights</dd></div>
-              <div><dt>From</dt><dd>[Price]</dd></div>
-              </dl>
-              <details>
-                <summary>Day by day</summary>
+              <details class="trip" data-stops="cairo luxor edfu komombo aswan" data-sails>
+                <summary><span class="trip-name">The Nile, unhurried</span><span class="trip-facts">8 days, 4 nights on the Nile</span></summary>
+                <p>Five-star hotels, a five-star ship, and four nights to watch the riverbanks drift past.</p>
                 <ol>
-                <li>Arrive in Cairo</li>
-                <li>Pyramids of Giza and the Grand Egyptian Museum</li>
-                <li>Fly to Luxor for Karnak, then board the ship</li>
-                <li>Valley of the Kings and the temple of Hatshepsut</li>
-                <li>Edfu and Kom Ombo</li>
-                <li>Philae and the Aswan High Dam</li>
-                <li>Fly to Cairo</li>
-                <li>Departure</li>
+                  <li>Arrive in Cairo</li>
+                  <li>Pyramids of Giza and the Grand Egyptian Museum</li>
+                  <li>Fly to Luxor for Karnak, then board the ship</li>
+                  <li>Valley of the Kings and the temple of Hatshepsut</li>
+                  <li>Edfu and Kom Ombo</li>
+                  <li>Philae and the Aswan High Dam</li>
+                  <li>Fly to Cairo</li>
+                  <li>Departure</li>
                 </ol>
+                <p class="trip-foot"><span>From [Price]</span><a href="#plan" data-trip="The Nile, unhurried">Ask about this trip</a></p>
               </details>
-              <a href="#plan" data-trip="The Nile, unhurried">Ask about this trip</a>
-            </article>
-            <article class="trip">
-              <h4>River, reef, and pyramids</h4>
-              <p class="route">Cairo, Aswan, Luxor, Sharm El Sheikh</p>
-              <p>A long, generous journey with the Nile at its heart and three free days beside the Red Sea.</p>
-              <dl>
-              <div><dt>Length</dt><dd>12 days</dd></div>
-              <div><dt>On the Nile</dt><dd>3 nights</dd></div>
-              <div><dt>From</dt><dd>[Price]</dd></div>
-              </dl>
-              <details>
-                <summary>Day by day</summary>
+              <details class="trip" data-stops="cairo aswan komombo edfu luxor sharm" data-sails>
+                <summary><span class="trip-name">River, reef, and pyramids</span><span class="trip-facts">12 days, 3 nights on the Nile</span></summary>
+                <p>A long, generous journey with the Nile at its heart and three free days beside the Red Sea.</p>
                 <ol>
-                <li>Arrive in Cairo</li>
-                <li>Pyramids of Giza, then the night train south</li>
-                <li>Philae, then board the ship in Aswan</li>
-                <li>Kom Ombo and Edfu</li>
-                <li>Valley of the Kings and the temple of Hatshepsut</li>
-                <li>Karnak, then fly to Sharm El Sheikh</li>
-                <li>A free day by the sea</li>
-                <li>A free day by the sea</li>
-                <li>A free day by the sea</li>
-                <li>Fly to Cairo</li>
-                <li>Saqqara, Memphis, and Dahshur</li>
-                <li>Departure</li>
+                  <li>Arrive in Cairo</li>
+                  <li>Pyramids of Giza, then the night train south</li>
+                  <li>Philae, then board the ship in Aswan</li>
+                  <li>Kom Ombo and Edfu</li>
+                  <li>Valley of the Kings and the temple of Hatshepsut</li>
+                  <li>Karnak, then fly to Sharm El Sheikh</li>
+                  <li>A free day by the sea</li>
+                  <li>A free day by the sea</li>
+                  <li>A free day by the sea</li>
+                  <li>Fly to Cairo</li>
+                  <li>Saqqara, Memphis, and Dahshur</li>
+                  <li>Departure</li>
                 </ol>
+                <p class="trip-foot"><span>From [Price]</span><a href="#plan" data-trip="River, reef, and pyramids">Ask about this trip</a></p>
               </details>
-              <a href="#plan" data-trip="River, reef, and pyramids">Ask about this trip</a>
-            </article>
-          </div>
-          <div class="trip-list" data-kind="Hidden Egypt" hidden>
-            <article class="trip">
-              <h4>The salt lakes of Siwa</h4>
-              <p class="route">Cairo, Aswan, Luxor, Alexandria, Siwa</p>
-              <p>Past the last town and into the Western Desert, to an oasis of palms, mud-brick walls, and still water.</p>
-              <dl>
-              <div><dt>Length</dt><dd>10 days</dd></div>
-              <div><dt>On the Nile</dt><dd>3 nights</dd></div>
-              <div><dt>From</dt><dd>[Price]</dd></div>
-              </dl>
-              <details>
-                <summary>Day by day</summary>
+            </div>
+            <div class="trip-list" data-kind="Hidden Egypt" hidden>
+              <details class="trip" data-stops="cairo aswan komombo edfu luxor alexandria siwa" data-sails open>
+                <summary><span class="trip-name">The salt lakes of Siwa</span><span class="trip-facts">10 days, 3 nights on the Nile</span></summary>
+                <p>Past the last town and into the Western Desert, to an oasis of palms, mud-brick walls, and still water.</p>
                 <ol>
-                <li>Arrive in Cairo</li>
-                <li>Pyramids of Giza and the Grand Egyptian Museum</li>
-                <li>Fly to Aswan, visit Philae, and board the ship</li>
-                <li>Kom Ombo and Edfu</li>
-                <li>Valley of the Kings and the temple of Hatshepsut</li>
-                <li>Karnak and Luxor Temple, then fly to Cairo</li>
-                <li>Alexandria</li>
-                <li>Siwa: Shali Fortress, the Oracle, and sunset on the salt lakes</li>
-                <li>Back across the desert to Cairo</li>
-                <li>Departure</li>
+                  <li>Arrive in Cairo</li>
+                  <li>Pyramids of Giza and the Grand Egyptian Museum</li>
+                  <li>Fly to Aswan, visit Philae, and board the ship</li>
+                  <li>Kom Ombo and Edfu</li>
+                  <li>Valley of the Kings and the temple of Hatshepsut</li>
+                  <li>Karnak and Luxor Temple, then fly to Cairo</li>
+                  <li>Alexandria</li>
+                  <li>Siwa: Shali Fortress, the Oracle, and sunset on the salt lakes</li>
+                  <li>Back across the desert to Cairo</li>
+                  <li>Departure</li>
                 </ol>
+                <p class="trip-foot"><span>From [Price]</span><a href="#plan" data-trip="The salt lakes of Siwa">Ask about this trip</a></p>
               </details>
-              <a href="#plan" data-trip="The salt lakes of Siwa">Ask about this trip</a>
-            </article>
-            <article class="trip">
-              <h4>A night in the desert</h4>
-              <p class="route">Cairo, Luxor, Aswan, Alexandria, Bahariya</p>
-              <p>Sleep in a desert camp, soak in a hot spring, and walk among the pale rock shapes of the White Desert.</p>
-              <dl>
-              <div><dt>Length</dt><dd>12 days</dd></div>
-              <div><dt>On the Nile</dt><dd>4 nights</dd></div>
-              <div><dt>From</dt><dd>[Price]</dd></div>
-              </dl>
-              <details>
-                <summary>Day by day</summary>
+              <details class="trip" data-stops="cairo luxor edfu komombo aswan alexandria bahariya" data-sails>
+                <summary><span class="trip-name">A night in the desert</span><span class="trip-facts">12 days, 4 nights on the Nile</span></summary>
+                <p>Sleep in a desert camp, soak in a hot spring, and walk among the pale rock shapes of the White Desert.</p>
                 <ol>
-                <li>Arrive in Cairo</li>
-                <li>Pyramids of Giza and the Grand Egyptian Museum</li>
-                <li>Fly to Luxor for Karnak, then board the ship</li>
-                <li>Valley of the Kings and the temple of Hatshepsut</li>
-                <li>Edfu and Kom Ombo</li>
-                <li>Philae and the Aswan High Dam</li>
-                <li>Fly to Cairo</li>
-                <li>Alexandria</li>
-                <li>The Citadel and Old Cairo</li>
-                <li>Bahariya Oasis and a night in camp</li>
-                <li>The Black and White Deserts</li>
-                <li>Departure</li>
+                  <li>Arrive in Cairo</li>
+                  <li>Pyramids of Giza and the Grand Egyptian Museum</li>
+                  <li>Fly to Luxor for Karnak, then board the ship</li>
+                  <li>Valley of the Kings and the temple of Hatshepsut</li>
+                  <li>Edfu and Kom Ombo</li>
+                  <li>Philae and the Aswan High Dam</li>
+                  <li>Fly to Cairo</li>
+                  <li>Alexandria</li>
+                  <li>The Citadel and Old Cairo</li>
+                  <li>Bahariya Oasis and a night in camp</li>
+                  <li>The Black and White Deserts</li>
+                  <li>Departure</li>
                 </ol>
+                <p class="trip-foot"><span>From [Price]</span><a href="#plan" data-trip="A night in the desert">Ask about this trip</a></p>
               </details>
-              <a href="#plan" data-trip="A night in the desert">Ask about this trip</a>
-            </article>
-            <article class="trip">
-              <h4>Sunrise on Mount Sinai</h4>
-              <p class="route">Cairo, Sharm El Sheikh, Saint Catherine</p>
-              <p>Climb through the night with a Bedouin guide and meet the sun at the summit.</p>
-              <dl>
-              <div><dt>Length</dt><dd>7 days</dd></div>
-              <div><dt>From</dt><dd>[Price]</dd></div>
-              </dl>
-              <details>
-                <summary>Day by day</summary>
+              <details class="trip" data-stops="cairo sharm catherine">
+                <summary><span class="trip-name">Sunrise on Mount Sinai</span><span class="trip-facts">7 days</span></summary>
+                <p>Climb through the night with a Bedouin guide and meet the sun at the summit.</p>
                 <ol>
-                <li>Arrive in Cairo</li>
-                <li>Pyramids of Giza and the Grand Egyptian Museum</li>
-                <li>Fly to Sharm El Sheikh</li>
-                <li>A free day by the sea, then the night climb</li>
-                <li>Sunrise at the summit and Saint Catherine’s Monastery</li>
-                <li>Fly to Cairo</li>
-                <li>Departure</li>
+                  <li>Arrive in Cairo</li>
+                  <li>Pyramids of Giza and the Grand Egyptian Museum</li>
+                  <li>Fly to Sharm El Sheikh</li>
+                  <li>A free day by the sea, then the night climb</li>
+                  <li>Sunrise at the summit and Saint Catherine’s Monastery</li>
+                  <li>Fly to Cairo</li>
+                  <li>Departure</li>
                 </ol>
+                <p class="trip-foot"><span>From [Price]</span><a href="#plan" data-trip="Sunrise on Mount Sinai">Ask about this trip</a></p>
               </details>
-              <a href="#plan" data-trip="Sunrise on Mount Sinai">Ask about this trip</a>
-            </article>
-          </div>
-          <div class="trip-list" data-kind="Nile experiences" hidden>
-            <article class="trip">
-              <h4>Night train to the Nile</h4>
-              <p class="route">Cairo, Aswan, Kom Ombo, Luxor</p>
-              <p>Fall asleep in Cairo and wake up in the south, with the ship waiting in Aswan.</p>
-              <dl>
-              <div><dt>Length</dt><dd>7 days</dd></div>
-              <div><dt>On the Nile</dt><dd>3 nights</dd></div>
-              <div><dt>From</dt><dd>[Price]</dd></div>
-              </dl>
-              <details>
-                <summary>Day by day</summary>
+            </div>
+            <div class="trip-list" data-kind="Nile experiences" hidden>
+              <details class="trip" data-stops="cairo aswan komombo edfu luxor" data-sails open>
+                <summary><span class="trip-name">Night train to the Nile</span><span class="trip-facts">7 days, 3 nights on the Nile</span></summary>
+                <p>Fall asleep in Cairo and wake up in the south, with the ship waiting in Aswan.</p>
                 <ol>
-                <li>Arrive in Cairo</li>
-                <li>Pyramids of Giza, then the night train south</li>
-                <li>Philae, then board the ship in Aswan</li>
-                <li>Kom Ombo and Edfu</li>
-                <li>Valley of the Kings and the temple of Hatshepsut</li>
-                <li>Karnak and Luxor Temple, then the night train north</li>
-                <li>Departure from Cairo</li>
+                  <li>Arrive in Cairo</li>
+                  <li>Pyramids of Giza, then the night train south</li>
+                  <li>Philae, then board the ship in Aswan</li>
+                  <li>Kom Ombo and Edfu</li>
+                  <li>Valley of the Kings and the temple of Hatshepsut</li>
+                  <li>Karnak and Luxor Temple, then the night train north</li>
+                  <li>Departure from Cairo</li>
                 </ol>
+                <p class="trip-foot"><span>From [Price]</span><a href="#plan" data-trip="Night train to the Nile">Ask about this trip</a></p>
               </details>
-              <a href="#plan" data-trip="Night train to the Nile">Ask about this trip</a>
-            </article>
-            <article class="trip">
-              <h4>Four nights on the river</h4>
-              <p class="route">Cairo, Luxor, Edfu, Aswan</p>
-              <p>The classic sailing from Luxor to Aswan, with flights to keep the travel days light.</p>
-              <dl>
-              <div><dt>Length</dt><dd>8 days</dd></div>
-              <div><dt>On the Nile</dt><dd>4 nights</dd></div>
-              <div><dt>From</dt><dd>[Price]</dd></div>
-              </dl>
-              <details>
-                <summary>Day by day</summary>
+              <details class="trip" data-stops="cairo luxor edfu komombo aswan" data-sails>
+                <summary><span class="trip-name">Four nights on the river</span><span class="trip-facts">8 days, 4 nights on the Nile</span></summary>
+                <p>The classic sailing from Luxor to Aswan, with flights to keep the travel days light.</p>
                 <ol>
-                <li>Arrive in Cairo</li>
-                <li>Pyramids of Giza and the Grand Egyptian Museum</li>
-                <li>Fly to Luxor for Karnak, then board the ship</li>
-                <li>Valley of the Kings and the temple of Hatshepsut</li>
-                <li>Edfu and Kom Ombo</li>
-                <li>Philae and the Aswan High Dam</li>
-                <li>Fly to Cairo</li>
-                <li>Departure</li>
+                  <li>Arrive in Cairo</li>
+                  <li>Pyramids of Giza and the Grand Egyptian Museum</li>
+                  <li>Fly to Luxor for Karnak, then board the ship</li>
+                  <li>Valley of the Kings and the temple of Hatshepsut</li>
+                  <li>Edfu and Kom Ombo</li>
+                  <li>Philae and the Aswan High Dam</li>
+                  <li>Fly to Cairo</li>
+                  <li>Departure</li>
                 </ol>
+                <p class="trip-foot"><span>From [Price]</span><a href="#plan" data-trip="Four nights on the river">Ask about this trip</a></p>
               </details>
-              <a href="#plan" data-trip="Four nights on the river">Ask about this trip</a>
-            </article>
-            <article class="trip">
-              <h4>From the Nile to the Red Sea</h4>
-              <p class="route">Cairo, Aswan, Luxor, Hurghada</p>
-              <p>Old Cairo, three nights afloat, and a desert drive that ends at the sea.</p>
-              <dl>
-              <div><dt>Length</dt><dd>10 days</dd></div>
-              <div><dt>On the Nile</dt><dd>3 nights</dd></div>
-              <div><dt>From</dt><dd>[Price]</dd></div>
-              </dl>
-              <details>
-                <summary>Day by day</summary>
+              <details class="trip" data-stops="cairo aswan komombo edfu luxor hurghada" data-sails>
+                <summary><span class="trip-name">From the Nile to the Red Sea</span><span class="trip-facts">10 days, 3 nights on the Nile</span></summary>
+                <p>Old Cairo, three nights afloat, and a desert drive that ends at the sea.</p>
                 <ol>
-                <li>Arrive in Cairo</li>
-                <li>Pyramids of Giza, Saqqara, and Memphis</li>
-                <li>Grand Egyptian Museum, the Citadel, and Khan el-Khalili</li>
-                <li>Fly to Aswan, visit Philae, and board the ship</li>
-                <li>Kom Ombo</li>
-                <li>Edfu, then sail to Luxor</li>
-                <li>Valley of the Kings, then drive to Hurghada</li>
-                <li>A free day by the sea</li>
-                <li>Return to Cairo by road</li>
-                <li>Departure</li>
+                  <li>Arrive in Cairo</li>
+                  <li>Pyramids of Giza, Saqqara, and Memphis</li>
+                  <li>Grand Egyptian Museum, the Citadel, and Khan el-Khalili</li>
+                  <li>Fly to Aswan, visit Philae, and board the ship</li>
+                  <li>Kom Ombo</li>
+                  <li>Edfu, then sail to Luxor</li>
+                  <li>Valley of the Kings, then drive to Hurghada</li>
+                  <li>A free day by the sea</li>
+                  <li>Return to Cairo by road</li>
+                  <li>Departure</li>
                 </ol>
+                <p class="trip-foot"><span>From [Price]</span><a href="#plan" data-trip="From the Nile to the Red Sea">Ask about this trip</a></p>
               </details>
-              <a href="#plan" data-trip="From the Nile to the Red Sea">Ask about this trip</a>
-            </article>
+            </div>
           </div>
         </div>
+      </div>
+    </section>
+
+    <section class="section light sand" id="care">
+      <div class="wrap">
+        <h2>In good hands, from the first message</h2>
+        <ul class="care-list">
+          <li><h3>Personalized planning</h3><p>Your pace, your interests, and your budget shape the route.</p></li>
+          <li><h3>Safe and guided</h3><p>A warm, thoughtfully guided experience you can enjoy with confidence.</p></li>
+          <li><h3>Local expertise</h3><p>People who love this country show you the Egypt they know.</p></li>
+          <li><h3>Quality guaranteed</h3><p>The same care on every journey, whatever its price.</p></li>
+        </ul>
       </div>
     </section>
 
@@ -404,77 +335,26 @@
       <div class="wrap stack">
         <h2>Behind every stone, a story waiting to be discovered</h2>
         <div class="story-list">
-        <article>
-          <svg width="120" height="72" viewBox="0 0 120 72" aria-hidden="true"><circle cx="60" cy="28" r="20" fill="#C6A75E"/><path d="M4 68C8 34 20 22 32 22C44 22 44 54 60 54C76 54 76 22 88 22C100 22 112 34 116 68Z" fill="none" stroke="#C6A75E" stroke-width="2.5"/></svg>
-          <h3>The horizon in our name</h3>
-          <p>Ancient Egyptians wrote akhet, the horizon, as the sun resting between two hills. It marked the place where the sun was born each morning.</p>
-        </article>
-        <article>
-          <svg width="120" height="72" viewBox="0 0 120 72" aria-hidden="true"><g fill="none" stroke="#C6A75E" stroke-width="2.5" stroke-linejoin="round"><path d="M60 6C74 22 74 44 60 58C46 44 46 22 60 6Z" fill="#C6A75E"/><path d="M52 50C36 44 30 28 34 14C42 16 48 22 50 28M68 50C84 44 90 28 86 14C78 16 72 22 70 28"/><path d="M56 56C36 58 20 46 14 30C22 28 30 30 34 34M64 56C84 58 100 46 106 30C98 28 90 30 86 34"/><path d="M8 68H112"/></g></svg>
-          <h3>The flower that follows the sun</h3>
-          <p>The blue lotus closes at night and opens again by day. Egyptians saw creation and rebirth in it, and carved it into columns across the country.</p>
-        </article>
-        <article>
-          <svg width="120" height="72" viewBox="0 0 120 72" aria-hidden="true"><path d="M6 68V16L18 6H102L114 16V68" fill="none" stroke="#C6A75E" stroke-width="2.5"/><path d="M50 68V34H70V68Z" fill="#C6A75E"/><path d="M20 68V34H38V68M82 68V34H100V68M14 22H106" fill="none" stroke="#C6A75E" stroke-width="2.5"/></svg>
-          <h3>Two mornings at Abu Simbel</h3>
-          <p>Around 22 February and 22 October, the rising sun reaches deep inside the Great Temple and lights the statues in its innermost room.</p>
-        </article>
+          <article>
+            <img src="images/stone-horizon.svg" alt="The sun between two hills" loading="lazy">
+            <h3>The horizon in our name</h3>
+            <p>Ancient Egyptians wrote akhet, the horizon, as the sun resting between two hills. It marked the place where the sun was born each morning.</p>
+          </article>
+          <article>
+            <img src="images/stone-lotus.svg" alt="A blue lotus opening on the water" loading="lazy">
+            <h3>The flower that follows the sun</h3>
+            <p>The blue lotus closes at night and opens again by day. Egyptians saw creation and rebirth in it, and carved it into columns across the country.</p>
+          </article>
+          <article>
+            <img src="images/stone-temple.svg" alt="The four seated figures of Abu Simbel around a lit doorway" loading="lazy">
+            <h3>Two mornings at Abu Simbel</h3>
+            <p>Around 22 February and 22 October, the rising sun reaches deep inside the Great Temple and lights the statues in its innermost room.</p>
+          </article>
         </div>
       </div>
     </section>
 
-    <section class="section light sand" id="care">
-      <div class="wrap stack">
-        <h2>In good hands, from the first message</h2>
-        <div class="care-list">
-        <div>
-          <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><path d="M8 36C8 24 22 28 22 18C22 10 32 10 34 14"/><circle cx="8" cy="38" r="3"/><path d="M34 6C39 6 41 10 41 13C41 18 34 24 34 24C34 24 27 18 27 13C27 10 29 6 34 6Z"/></svg>
-          <h3>Personalized planning</h3>
-          <p>Your pace, your interests, and your budget shape the route.</p>
-        </div>
-        <div>
-          <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><path d="M22 4L38 10V21C38 31 31 37 22 41C13 37 6 31 6 21V10Z"/><path d="M14 22L20 28L31 16"/></svg>
-          <h3>Safe and guided</h3>
-          <p>A warm, thoughtfully guided experience you can enjoy with confidence.</p>
-        </div>
-        <div>
-          <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="17"/><path d="M29 15L25 25L15 29L19 19Z"/></svg>
-          <h3>Local expertise</h3>
-          <p>People who love this country show you the Egypt they know.</p>
-        </div>
-        <div>
-          <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><path d="M12 7H32L41 18L22 39L3 18ZM3 18H41M15 18L22 39L29 18L22 7Z"/></svg>
-          <h3>Quality guaranteed</h3>
-          <p>The same care on every journey, whatever its price.</p>
-        </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section light" id="travelers">
-      <div class="wrap stack">
-        <div class="section-head">
-          <h2>What travelers carry home</h2>
-          <p class="note">Traveler stories are coming soon</p>
-        </div>
-        <div class="traveler-list">
-        <figure>
-          <blockquote class="quote">[A traveler’s own words about a moment they remember]</blockquote>
-          <figcaption><span class="portrait">Photo</span> [Name, country]</figcaption>
-        </figure>
-        <figure>
-          <blockquote class="quote">[A traveler’s own words about feeling safe and cared for]</blockquote>
-          <figcaption><span class="portrait">Photo</span> [Name, country]</figcaption>
-        </figure>
-        <figure>
-          <blockquote class="quote">[A traveler’s own words about their guide]</blockquote>
-          <figcaption><span class="portrait">Photo</span> [Name, country]</figcaption>
-        </figure>
-        </div>
-      </div>
-    </section>
-
-    <section class="section sand light" id="good-to-know">
+    <section class="section light" id="good-to-know">
       <div class="wrap split top">
         <h2>Good to know before you go</h2>
         <div class="faq">
@@ -551,7 +431,7 @@
       <a href="#stones">Behind every stone</a>
       <a href="#plan">Plan your journey</a>
       </nav>
-      <div class="contact"><a href="mailto:shimaaibrahim19698@gmail.com">shimaaibrahim19698@gmail.com</a><span>[Phone or WhatsApp]</span><span>[Social media links]</span></div>
+      <div class="contact"><a href="mailto:shimaaibrahim19698@gmail.com">shimaaibrahim19698@gmail.com</a></div>
     </div>
   </footer>
 </body>
