@@ -179,6 +179,8 @@ summary { padding-block: 10px; font-weight: 600; cursor: pointer; }
 .wide { grid-column: 1 / -1; }
 .error { font-weight: 600; color: #9a2b14; }
 .form-card .note { font-size: 15px; color: #4d4639; }
+.form-card a[href^="mailto"] { color: var(--bronze); text-decoration: underline; overflow-wrap: anywhere; }
+.contact a { overflow-wrap: anywhere; }
 .sent h3 { margin-bottom: 16px; font-size: 28px; line-height: 1.25; overflow-wrap: anywhere; }
 .sent .button { margin-top: 20px; }
 
