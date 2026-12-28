@@ -120,3 +120,8 @@ byId('again').addEventListener('click', () => {
   suggestedWish = '';
   showForm(true);
 });
+
+// Hero video: plays unless the visitor asked for reduced motion, who sees the still lotus
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  byId('hero-video').play().catch(() => {});
+}
